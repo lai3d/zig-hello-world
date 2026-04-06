@@ -17,6 +17,7 @@ zig build run
 - [Zig vs Rust comparison (中文)](docs/zig-vs-rust-zh.md) | [English](docs/zig-vs-rust-en.md)
 - [Zig Game Engines (中文)](docs/zig-game-engines-zh.md) | [English](docs/zig-game-engines-en.md)
 - [Zig OS Development (中文)](docs/zig-os-dev-zh.md) | [English](docs/zig-os-dev-en.md)
+- [Zig Blockchain Development (中文)](docs/zig-blockchain-zh.md) | [English](docs/zig-blockchain-en.md)
 
 ## License
 
